@@ -146,7 +146,7 @@ export default function ContribuerPage() {
                 Soutien financier
               </h2>
               <p className="mb-6 max-w-[52ch] text-[17px] leading-[1.6] text-[rgba(250,247,240,0.75)]">
-                Sankofa fonctionne sans publicité et sans financement privé.
+                Sankofa fonctionne sans publicité et sans sponsor.
                 Les dons paient les serveurs et le développement de nouvelles
                 fonctionnalités : c'est ce qui nous garde indépendants.
               </p>

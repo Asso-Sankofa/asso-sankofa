@@ -15,7 +15,7 @@ const EQUIPE = [
     initiales: "LD",
     nom: "Lamine Diaby",
     role: "Co-président et fondateur",
-    bio: "Ingénieur logiciel. Créateur de Poligraph et CNuisible.",
+    bio: "Ingénieur logiciel. Créateur de Poligraph, CNuisible, Repères et Décodeur Noir.",
   },
   {
     initiales: "CD",

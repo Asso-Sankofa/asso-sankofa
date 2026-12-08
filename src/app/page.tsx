@@ -28,6 +28,8 @@ const CHANTIERS = [
 const DATA_GOUV =
   "https://www.data.gouv.fr/dataservices/poligraph-api-transparence-politique-affaires-judiciaires-et-fact-checks-rest-json";
 
+const DECODEUR_NOIR = "https://decodeur-noir.fr";
+
 const LABEL_SOMBRE = "text-[rgba(250,247,240,0.6)]";
 
 export default async function Home() {
@@ -61,7 +63,8 @@ export default async function Home() {
               votes, les affaires judiciaires et les manquements déontologiques
               des médias et responsables politiques français. Avec Repères, nous
               rassemblons aussi les documents qui permettent d'examiner les
-              décisions de la France à propos de Gaza.
+              décisions de la France à propos de Gaza, et avec Décodeur Noir,
+              les études qui documentent le racisme anti-Noirs en France.
             </p>
             <div className="flex flex-col gap-3 sm:flex-row">
               <Button href="/projets" arrow>
@@ -297,7 +300,43 @@ export default async function Home() {
         </Container>
       </section>
 
-      {/* 7. Soutenir, seul bloc plein de la page */}
+      {/* 7. Décodeur Noir, dossier sourcé */}
+      <section className="border-b border-rule">
+        <Container className="grid grid-cols-1 py-20 lg:grid-cols-[1fr_1.4fr] lg:gap-14">
+          <div>
+            <Overline className="mb-6">
+              Dossier sourcé · en production
+            </Overline>
+            <h2 className="mb-4 text-[clamp(28px,4.5vw,34px)] font-bold leading-[1.05] tracking-[-0.035em] text-ink">
+              Décodeur Noir
+            </h2>
+            <a
+              href={DECODEUR_NOIR}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-mono text-[13px] tracking-[0.06em] text-indigo underline transition-colors duration-150 hover:text-ink"
+            >
+              decodeur-noir.fr &rarr;
+            </a>
+          </div>
+          <div className="mt-8 lg:mt-0">
+            <p className="mb-5 text-[17px] leading-[1.6] text-ink-soft">
+              Décodeur Noir raconte le racisme anti-Noirs en France : d'où il
+              vient, comment il agit aujourd'hui et ce qu'il produit. Le dossier
+              va de l'histoire (Code noir, racisme scientifique) aux effets
+              actuels : contrôles de police, emploi, logement, santé mentale.
+            </p>
+            <p className="mb-9 text-[17px] leading-[1.6] text-ink-soft">
+              Chaque chiffre renvoie à une étude ou un rapport public : Défenseur
+              des droits, CNRS, Observatoire national des discriminations. Les
+              chapitres sont publiés au fil de l'eau.
+            </p>
+            <Stat value="11" label="chapitres prévus" size="medium" />
+          </div>
+        </Container>
+      </section>
+
+      {/* 8. Soutenir, seul bloc plein de la page */}
       <section className="py-20">
         <Container>
           <div className="grid grid-cols-1 gap-10 bg-indigo p-8 sm:p-10 lg:grid-cols-[1.2fr_1fr] lg:p-16">
@@ -309,9 +348,9 @@ export default async function Home() {
                 Les serveurs coûtent de l'argent, le code prend du temps
               </h2>
               <p className="max-w-[52ch] text-[17px] leading-[1.6] text-[rgba(250,247,240,0.75)]">
-                Sankofa n'a pas de publicité, pas de financement privé. Votre
-                don couvre directement les coûts d'hébergement et de
-                développement.
+                Sankofa n'a ni publicité ni sponsor. Faire tourner nos sites
+                coûte environ 300 € par mois : votre don couvre directement
+                l'hébergement et le développement.
               </p>
             </div>
             <div className="flex flex-col justify-center gap-3">
