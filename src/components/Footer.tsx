@@ -16,6 +16,7 @@ const PROJETS = [
     href: "https://reperes-gaza.fr/",
     label: "Repères",
   },
+  { href: "https://decodeur-noir.fr", label: "Décodeur Noir" },
   { href: "https://github.com/ironlam", label: "GitHub" },
 ];
 

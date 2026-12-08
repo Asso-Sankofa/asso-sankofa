@@ -9,10 +9,11 @@ import { getStats } from "@/lib/stats";
 export const metadata: Metadata = {
   title: "Projets",
   description:
-    "Poligraph, CNuisible et Repères : les projets de l'Association Sankofa.",
+    "Poligraph, CNuisible, Repères et Décodeur Noir : les projets de l'Association Sankofa.",
 };
 
 const REPERES = "https://reperes-gaza.fr/";
+const DECODEUR_NOIR = "https://decodeur-noir.fr";
 
 const DATA_GOUV =
   "https://www.data.gouv.fr/dataservices/poligraph-api-transparence-politique-affaires-judiciaires-et-fact-checks-rest-json";
@@ -51,6 +52,14 @@ const INDEX: Ligne[] = [
     lien: { href: REPERES, label: "voir le site" },
   },
   {
+    nom: "Décodeur Noir",
+    objet:
+      "Le racisme anti-Noirs en France, de l'histoire aux effets actuels, chaque chiffre sourcé",
+    statut: "en production",
+    accent: "bg-ink",
+    lien: { href: DECODEUR_NOIR, label: "decodeur-noir.fr" },
+  },
+  {
     nom: "Déontologie publique",
     objet:
       "Suivi des obligations déontologiques des élus et responsables publics",
@@ -80,6 +89,13 @@ const FEATURES_REPERES = [
   "La résolution 2334 du Conseil de sécurité (2016) en détail : le vote, puis les suites de chaque paragraphe",
   "Un lexique et une page de méthode",
   "Corpus téléchargeable en JSON et en CSV",
+];
+
+const FEATURES_DECODEUR_NOIR = [
+  "Un dossier en onze chapitres, publiés au fil de l'eau",
+  "Les mécanismes du racisme expliqués un par un",
+  "Chaque chiffre accompagné de sa source, de sa date et de sa méthode",
+  "Des chapitres pensés pour être partagés un par un",
 ];
 
 const FEATURES_CNUISIBLE = [
@@ -118,7 +134,8 @@ export default async function ProjetsPage() {
             Poligraph cartographie la vie politique française. CNuisible
             documente les manquements à la déontologie journalistique. Repères
             aide à situer Gaza et les décisions de la France à partir de
-            documents publics. Deux autres chantiers sont ouverts.
+            documents publics. Décodeur Noir documente le racisme anti-Noirs
+            en France. Deux autres chantiers sont ouverts.
           </p>
         </Container>
       </section>
@@ -477,7 +494,55 @@ export default async function ProjetsPage() {
         </Container>
       </section>
 
-      {/* 6. Une idee de projet */}
+      {/* 6. Fiche Décodeur Noir */}
+      <section className="border-b border-rule">
+        <Container className="grid grid-cols-1 py-20 lg:grid-cols-[1.25fr_1fr] lg:gap-14">
+          <div>
+            <Overline className="mb-6">
+              04 · Dossier sourcé · en production
+            </Overline>
+            <h2 className="mb-6 text-[clamp(28px,3.6vw,44px)] font-bold leading-[1.05] tracking-[-0.04em] text-ink">
+              Décodeur Noir
+            </h2>
+            <p className="mb-5 max-w-[62ch] text-[17px] leading-[1.6] text-ink-soft">
+              Décodeur Noir raconte le racisme anti-Noirs en France, sources à
+              l'appui : d'où il vient, comment il agit aujourd'hui et ce qu'il
+              produit. Le nom vient du Code noir de 1685, dont l'Assemblée
+              nationale a voté l'abrogation en 2026.
+            </p>
+            <p className="mb-9 max-w-[62ch] text-[17px] leading-[1.6] text-ink-soft">
+              Chaque chiffre renvoie à une étude ou un rapport public, avec sa
+              date et sa méthode : Défenseur des droits, CNRS, Observatoire
+              national des discriminations, testings sur l'emploi et le
+              logement.
+            </p>
+
+            <h3 className="mb-4 font-mono text-[11px] font-medium tracking-[0.12em] uppercase text-ink-mute">
+              Fonctionnalités
+            </h3>
+            <SquareList items={FEATURES_DECODEUR_NOIR} className="mb-9" />
+
+            <Button href={DECODEUR_NOIR} external arrow>
+              Visiter Décodeur Noir
+            </Button>
+          </div>
+
+          <div className="mt-10 lg:mt-0 lg:border-l lg:border-rule lg:pl-14">
+            <h3 className="mb-4 font-mono text-[11px] font-medium tracking-[0.12em] uppercase text-ink-mute">
+              Chiffres clés
+            </h3>
+            <DataTable
+              className="mb-10"
+              rows={[
+                { label: "Chapitres prévus", value: "11" },
+                { label: "Période couverte", value: "1685 à aujourd'hui" },
+              ]}
+            />
+          </div>
+        </Container>
+      </section>
+
+      {/* 7. Une idee de projet */}
       <section className="py-16">
         <Container>
           <div className="flex flex-col items-start gap-6 bg-surface-2 p-8 sm:p-10 md:flex-row md:items-center md:justify-between">
