@@ -23,6 +23,11 @@ const CHANTIERS = [
     texte:
       "Expliquer ce que votent les élus, comment fonctionne une mise en examen, à qui appartient tel média.",
   },
+  {
+    titre: "Lutte contre les discriminations",
+    texte:
+      "Rassembler les études et rapports publics qui mesurent les discriminations en France. Premier dossier : le racisme anti-Noirs, avec Décodeur Noir.",
+  },
 ];
 
 const DATA_GOUV =
@@ -128,10 +133,10 @@ export default async function Home() {
         <Container className="py-20">
           <SectionHead
             title="Ce qu'on fait concrètement"
-            note="trois chantiers, tous open source"
+            note="quatre chantiers"
             className="mb-14"
           />
-          <div className="grid grid-cols-1 gap-10 md:grid-cols-3">
+          <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
             {CHANTIERS.map((chantier, index) => (
               <div key={chantier.titre} className="border-t-2 border-ink pt-6">
                 <p className="mb-4 font-mono text-[11px] tracking-[0.12em] text-ink-mute">
