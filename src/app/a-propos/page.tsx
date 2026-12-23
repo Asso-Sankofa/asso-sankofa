@@ -80,11 +80,16 @@ export default function AProposPage() {
               </em>
               .
             </p>
-            <p className="max-w-[58ch] text-[17px] leading-[1.6] text-ink-soft">
+            <p className="mb-6 max-w-[58ch] text-[17px] leading-[1.6] text-ink-soft">
               Appliqué à ce qu'on fait : les données publiques existent (votes,
               affaires, sanctions, patrimoine), mais elles sont dispersées et
               rarement croisées. Notre travail, c'est d'aller les chercher et
               de les rendre utilisables.
+            </p>
+            <p className="max-w-[58ch] text-[17px] leading-[1.6] text-ink-soft">
+              Nous appliquons la même méthode aux discriminations : rassembler
+              les études et rapports publics qui les mesurent. Le premier
+              dossier, Décodeur Noir, porte sur le racisme anti-Noirs.
             </p>
           </div>
         </Container>
